@@ -1,2 +1,1 @@
-# CSS-WEEK1-HW1
-css: color, font-size,display,text-align,...
+# week1-css-HW1
